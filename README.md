@@ -1,5 +1,5 @@
 My personal fork of Clone Driver v2 with several fixes and new settings.
-Options for new settings default to Sonic 1 / 2-faithful selections.
+New settings default to Sonic 1 / 2-faithful selections.
 
 s1disasm_git
 ============
