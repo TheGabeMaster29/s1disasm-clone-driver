@@ -1,16 +1,5 @@
-You can use this source code for your projects. No problem. :)
-
-Port by TheBlad768
-
-The sound driver is ported from SCE:
-
-See: https://github.com/TheBlad768/Sonic-Clean-Engine-S.C.E.-
-
-Project Sonic 1: Two-Eight:
-https://github.com/TheBlad768/s1disasm-clone-driver/tree/ProjectSonic1TwoEight
-
-asm68k version:
-https://github.com/TheBlad768/s1disasm-clone-driver/tree/asm68k
+My personal fork of Clone Driver v2 with several fixes and new settings.
+Options for new settings default to Sonic 1 / 2-faithful selections.
 
 s1disasm_git
 ============
